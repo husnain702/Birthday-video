@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" fill="none">
+  <defs>
+    <radialGradient id="lanternGlow" cx="50%" cy="62%" r="55%">
+      <stop offset="0%" stop-color="#FFF9E6"/>
+      <stop offset="45%" stop-color="#F7C96E"/>
+      <stop offset="85%" stop-color="#D4822A"/>
+      <stop offset="100%" stop-color="#8C4212"/>
+    </radialGradient>
+    <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#FF9800" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="60" cy="76" rx="46" ry="58" fill="#F7C96E" opacity="0.14"/>
+  <path d="M35 28C35 19 46 14 60 14C74 14 85 19 85 28L92 98C92 108 78 118 60 118C42 118 28 108 28 98L35 28Z" fill="url(#lanternGlow)" stroke="#FFE8B0" stroke-width="1.2"/>
+  <path d="M46 16L42 114M74 16L78 114" stroke="#A6581A" stroke-width="0.9" opacity="0.45"/>
+  <ellipse cx="60" cy="114" rx="22" ry="6" fill="#4A2208" stroke="#E6B45A" stroke-width="1"/>
+  <circle cx="60" cy="112" r="11" fill="url(#flameGlow)"/>
+  <path d="M60 103C62.5 107 64 110 60 114C56 110 57.5 107 60 103Z" fill="#FFFDF5"/>
+</svg>

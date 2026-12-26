@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="50%" stop-color="#E6C27A"/>
+      <stop offset="100%" stop-color="#B8893D"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <circle cx="100" cy="100" r="84" stroke="url(#goldGrad)" stroke-width="0.75" stroke-dasharray="3 5" opacity="0.55"/>
+  <circle cx="100" cy="100" r="70" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.35"/>
+  <path d="M116 42C86.2 42 62 66.2 62 96C62 125.8 86.2 150 116 150C125.5 150 134.4 147.5 142.1 143.1C135.5 145.1 128.4 146.1 121.1 146.1C93.8 146.1 71.7 124 71.7 96.7C71.7 69.4 93.8 47.3 121.1 47.3C128.4 47.3 135.5 48.4 142.1 50.4C134.4 45.9 125.5 42 116 42Z" fill="url(#goldGrad)" filter="url(#glow)"/>
+  <path d="M132 68L135.5 78.5L146 82L135.5 85.5L132 96L128.5 85.5L118 82L128.5 78.5L132 68Z" fill="#FFF2CC" filter="url(#glow)"/>
+  <path d="M148 105L150 111L156 113L150 115L148 121L146 115L140 113L146 111L148 105Z" fill="#E6C27A" opacity="0.9"/>
+  <circle cx="115" cy="116" r="2" fill="#FFF2CC" opacity="0.8"/>
+  <circle cx="144" cy="64" r="1.5" fill="#E6C27A" opacity="0.8"/>
+</svg>
